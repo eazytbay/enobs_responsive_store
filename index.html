@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enobs Online Store</title>
+  
+  <!-- CDN link for Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CDN link Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"/>
+  <!--CDN Link Google Font (Roboto) -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Enobs Online Store</a>
+      <!-- Offcanvas trigger (All Categories button) -->
+       <a class="btn btn-warning ms-3" data-bs-toggle="offcanvas"
+       href="#offcanvasCategories">
+       <i class="bi bi-list"></i> Product Categories
+       </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a href="#" class="btn btn-outline-light ms-3"><i class="bi bi-cart"></i> Cart</a>
+      </div>
+    </div>
+  </nav>
+  <!-- Offcanvas Sidebar for Categories -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasCategories">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title">Categories</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="list-unstyled">
+      <li><a href="#">Electronics</a></li>
+      <li><a href="#">Fashion</a></li>
+      <li><a href="#">Home & Kitchen</a></li>
+      <li><a href="#">Sports</a></li>
+      <li><a href="#">Toys</a></li>
+    </ul>
+  </div>
+</div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Welcome to Enobs Online Store</h1>
+      <p class="lead">Your one-stop shop for everything you love</p>
+      <a href="#products" class="btn btn-primary btn-lg mt-3">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Product Section -->
+<section id="products" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Featured Products</h2>
+    <div class="row g-4">
+      <!-- Product 1 -->
+      <div class="col-md-4">
+        <div class="card product-card h-100 text-center ">
+          <img src="images/earbuds.jpg" class="card-img-top" alt="Wireless Bluetooth Earbuds">
+          <div class="card-body text-center">
+            <h5 class="card-title">Wireless Bluetooth Earbuds</h5>
+            <h6>Compact earbuds with noise cancellation and long battery life.</h6>
+            <p class="card-text">$49.99</p>
+            <a href="#" class="btn btn-primary">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 2 -->
+      <div class="col-md-4">
+        <div class="card product-card h-100">
+          <img src="images/gaming_laptop.png" class="card-img-top" alt="gaming_laptop">
+          <div class="card-body text-center">
+            <h5 class="card-title">Gaming Laptop</h5>
+            <h6>High-performance laptop with RTX graphics and RGB keyboard.</h6>
+            <p class="card-text">$1,299.99</p>
+            <a href="#" class="btn btn-primary">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 3 -->
+      <div class="col-md-4">
+        <div class="card product-card h-100">
+          <img src="images/smart_tv.jpg" class="card-img-top" alt="Product 3">
+          <div class="card-body text-center">
+            <h5 class="card-title">Smart Tv</h5>
+            <h6>Immersive 4K resolution with built-in streaming apps for your enjoyment</h6>
+            <p class="card-text">$599.99</p>
+            <a href="#" class="btn btn-primary">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 4 -->
+      <div class="col-md-4">
+        <div class="card product-card h-100">
+          <img src="images/bag.jpg" class="card-img-top" alt="Bag">
+          <div class="card-body text-center">
+            <h5 class="card-title">Women’s Handbag – Luxe Leather</h5>
+            <h6>Stylish genuine leather handbag perfect for work and travel.</h6>
+            <p class="card-text">$149.99</p>
+            <a href="#" class="btn btn-primary">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 5 -->
+      <div class="col-md-4">
+        <div class="card product-card h-100">
+          <img src="images/cofee_maker.jpg" class="card-img-top" alt="cofee_maker">
+          <div class="card-body text-center">
+            <h5 class="card-title">Electric cofee_maker</h5>
+            <h6>Brew fresh coffee with ease – programmable settings included.</h6>
+            <p class="card-text">$89.99</p>
+            <a href="#" class="btn btn-primary">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 6 -->
+      <div class="col-md-4">
+        <div class="card product-card h-100">
+          <img src="images/camera.jpg" class="card-img-top" alt="camera">
+          <div class="card-body text-center">
+            <h5 class="card-title">DSLR Camera – Canon EOS</h5>
+            <h6>Professional DSLR with 24MP lens, perfect for photography lovers.</h6>
+            <p class="card-text">$849.99</p>
+            <a href="#" class="btn btn-primary">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Deals of the Day Section -->
+<section id="deals" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Top Deals of the Day</h2>
+    <div class="row g-4">
+      <!-- Deal 1 -->
+      <div class="col-md-4 col-lg-2">
+        <div class="card h-100 text-center deal-card">
+          <img src="images/wireless.jpg" class="card-img-top" alt="Wireless">
+          <div class="card-body">
+            <h6 class="card-title">Wireless Headphones</h6>
+            <p class="text-danger fw-bold">$59.99 <del class="text-muted">$99.99</del></p>
+            <a href="#" class="btn btn-sm btn-primary">Grab Deal</a>
+          </div>
+        </div>
+      </div>
+      <!-- Deal 2 -->
+      <div class="col-md-4 col-lg-2">
+        <div class="card h-100 text-center deal-card">
+          <img src="images/watch.jpg" class="card-img-top" alt="watch">
+          <div class="card-body">
+            <h6 class="card-title">Smart Watch</h6>
+            <p class="text-danger fw-bold">$79.99 <del class="text-muted">$129.99</del></p>
+            <a href="#" class="btn btn-sm btn-primary">Grab Deal</a>
+          </div>
+        </div>
+      </div>
+      <!-- Deal 3 -->
+      <div class="col-md-4 col-lg-2">
+        <div class="card h-100 text-center deal-card">
+          <img src="images/sneakers.jpg" class="card-img-top" alt="sneakers">
+          <div class="card-body">
+            <h6 class="card-title">Sneakers</h6>
+            <p class="text-danger fw-bold">$39.99 <del class="text-muted">$69.99</del></p>
+            <a href="#" class="btn btn-sm btn-primary">Grab Deal</a>
+          </div>
+        </div>
+      </div>
+      <!-- Deal 4 -->
+      <div class="col-md-4 col-lg-2">
+        <div class="card h-100 text-center deal-card">
+          <img src="images/laptop_bag.jpg" class="card-img-top" alt="laptop_bag">
+          <div class="card-body">
+            <h6 class="card-title">Laptop Bag</h6>
+            <p class="text-danger fw-bold">$19.99 <del class="text-muted">$39.99</del></p>
+            <a href="#" class="btn btn-sm btn-primary">Grab Deal</a>
+          </div>
+        </div>
+      </div>
+      <!-- Deal 5 -->
+      <div class="col-md-4 col-lg-2">
+        <div class="card h-100 text-center deal-card">
+          <img src="images/chair.jpg" class="card-img-top" alt="chair">
+          <div class="card-body">
+            <h6 class="card-title">chair</h6>
+            <p class="text-danger fw-bold">$229.99 <del class="text-muted">$250.99</del></p>
+            <a href="#" class="btn btn-sm btn-primary">Grab Deal</a>
+          </div>
+        </div>
+      </div>
+      <!-- Deal 6 -->
+      <div class="col-md-4 col-lg-2">
+        <div class="card h-100 text-center deal-card">
+          <img src="images/mouse.png" class="card-img-top" alt="Gaming mouse">
+          <div class="card-body">
+            <h6 class="card-title">Gaming Mouse</h6>
+            <p class="text-danger fw-bold">$24.99 <del class="text-muted">$49.99</del></p>
+            <a href="#" class="btn btn-sm btn-primary">Grab Deal</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4">
+    <p>© 2025 Enobs Online Store. All rights reserved.</p>
+    <div>
+      <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+      <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+    </div>
+  </footer>
+
+  <!-- Bootstrap Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

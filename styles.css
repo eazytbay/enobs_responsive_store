@@ -1,0 +1,73 @@
+/* Global background + text */
+body {
+  background-color: #F3F3F3;
+  color: #000;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #131921 !important; /* dark navy */
+}
+
+.navbar-brand,
+.nav-link {
+  color: #fff !important;
+}
+
+.nav-link:hover {
+  color: #FF9900 !important;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #FF9900 !important;
+  border-color: #FF9900 !important;
+}
+.deal-card img {
+  height: 150px;        /* fixed height */
+  object-fit: cover;    /* crops the image neatly */
+  width: 100%;          /* makes sure it fills the card width */
+}
+
+.deal-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.deal-card .card-body {
+  flex-grow: 1;  /* pushes the button down */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.product-card img {
+  height: 200px;        /* Makes it a bit taller than deals */
+  object-fit: cover;    /* keeps image within proportions*/
+  width: 100%;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card .card-body {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+
+.btn-primary:hover {
+  background-color: #e68a00 !important;
+  border-color: #e68a00 !important;
+}
+
+/* Footer */
+footer {
+  background-color: #131921 !important;
+  color: #fff !important;
+}
